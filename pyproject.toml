@@ -1,0 +1,19 @@
+[project]
+name = "credit-engine"
+version = "0.1.0"
+description = "Explainable credit underwriting engine: WoE scorecard vs monotonic XGBoost, SHAP reason codes, fairness and drift monitoring"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0", "numpy", "scikit-learn", "xgboost", "lightgbm", "optbinning",
+    "shap", "mlflow", "fastapi", "uvicorn", "pydantic", "streamlit", "matplotlib", "pyarrow",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "jupyter", "nbclient"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
