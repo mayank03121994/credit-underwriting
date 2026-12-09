@@ -3,7 +3,7 @@
 Instant retail-loan decisions that explain themselves — to the applicant, the credit officer and the regulator.
 
 - **Champion:** WoE / logistic scorecard scaled to points (PDO)
-- **Challenger:** monotonic-constrained XGBoost
+- **Challengers:** a bake-off across model families (glass-box and gradient-boosted), judged on accuracy, calibration, explainability, monotonicity, stability and latency
 - **Explainability:** SHAP → plain-language reason codes
 - **Responsible AI:** segment fairness tests, reject inference
 - **Production:** MLflow registry, FastAPI `/score`, PSI/CSI drift monitoring, Docker
@@ -15,8 +15,10 @@ Data: [Home Credit Default Risk](https://www.kaggle.com/c/home-credit-default-ri
 ```
 data/raw/            Kaggle CSVs (not committed)
 data/processed/      modelling table (parquet)
-src/credit_engine/   data.py (cleaning, bureau features), metrics.py (Gini, KS, IV, PSI)
-notebooks/           01_data_understanding.ipynb, ...
+src/credit_engine/   data.py (cleaning, bureau features), metrics.py (Gini, KS, IV, PSI),
+                     scorecard.py (binning, WoE, selection, logistic regression, PDO points)
+notebooks/           01_data_understanding.ipynb, 02_scorecard.ipynb
+docs/                decision_log.md
 tests/               pytest: metrics + data contracts
 api/  app/  monitoring/  configs/  docs/  reports/
 ```
@@ -33,8 +35,8 @@ jupyter notebook notebooks/01_data_understanding.ipynb
 | Week | Deliverable | Status |
 |---|---|---|
 | 1 | Data profile, bureau features, IV preview, tests | ✅ |
-| 2 | WoE scorecard + PRD v1 | ⏳ |
-| 3–4 | XGBoost challenger, SHAP reason codes, cut-off | |
+| 2 | WoE scorecard (17 variables, validation Gini 0.494) + PRD v1 | ✅ |
+| 3–4 | Model bake-off, SHAP reason codes, cut-off | |
 | 5–6 | Fairness, reject inference, MLflow, API, monitoring | |
 | 7–8 | Demo app, GenAI layer, case study | |
 
