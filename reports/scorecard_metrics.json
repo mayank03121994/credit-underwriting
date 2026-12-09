@@ -1,0 +1,8 @@
+{
+  "Gini train": 0.49826251752006256,
+  "Gini valid": 0.493520751787492,
+  "KS valid": 0.3669127791278718,
+  "PSI train vs valid": 0.00026830191956730585,
+  "Gini thin-file": 0.40278624380300565,
+  "Gini with bureau file": 0.5089886373664649
+}
