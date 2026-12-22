@@ -1,0 +1,23 @@
+{
+  "model": "Neural net (MLP)",
+  "gini_valid": 0.4932935899554016,
+  "ks_valid": 0.3632108328797696,
+  "calibration_error": 0.00329627178230141,
+  "monotonicity": 0.9048148148148148,
+  "cv_gini_mean": 0.47571632977322104,
+  "cv_gini_std": 0.006479576408807403,
+  "latency_ms": 7.016449000005309,
+  "approval_at_5pct": 0.7902918093916663,
+  "gini_thin": 0.418081468855831,
+  "explainability": 0.1,
+  "fit_seconds": 13.451893329620361,
+  "params": {
+    "h": [
+      64,
+      32
+    ],
+    "alpha": 0.00019762189340280086,
+    "lr": 0.0002692655251486473
+  },
+  "n_trials": 8
+}

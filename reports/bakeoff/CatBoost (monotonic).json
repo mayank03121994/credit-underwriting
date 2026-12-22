@@ -1,0 +1,21 @@
+{
+  "model": "CatBoost (monotonic)",
+  "gini_valid": 0.5175325363885772,
+  "ks_valid": 0.3817449078638703,
+  "calibration_error": 0.004985460041194517,
+  "monotonicity": 1.0,
+  "cv_gini_mean": 0.49994220290939334,
+  "cv_gini_std": 0.0016637973546490274,
+  "latency_ms": 4.565152999930433,
+  "approval_at_5pct": 0.8117547587044184,
+  "gini_thin": 0.4360603104203198,
+  "explainability": 0.6,
+  "fit_seconds": 35.22442436218262,
+  "params": {
+    "lr": 0.09230320822645494,
+    "depth": 4,
+    "l2": 6.172115948107071,
+    "n": 300
+  },
+  "n_trials": 8
+}

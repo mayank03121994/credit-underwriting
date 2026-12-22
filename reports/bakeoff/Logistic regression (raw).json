@@ -1,0 +1,18 @@
+{
+  "model": "Logistic regression (raw)",
+  "gini_valid": 0.4962396388999546,
+  "ks_valid": 0.3663771281080261,
+  "calibration_error": 0.001917412690967612,
+  "monotonicity": 1.0,
+  "cv_gini_mean": 0.4869952377143692,
+  "cv_gini_std": 0.006970193084099053,
+  "latency_ms": 5.357406499996387,
+  "approval_at_5pct": 0.7999826562025756,
+  "gini_thin": 0.40917729845094897,
+  "explainability": 0.8,
+  "fit_seconds": 6.4264750480651855,
+  "params": {
+    "C": 0.03148911647956861
+  },
+  "n_trials": 8
+}

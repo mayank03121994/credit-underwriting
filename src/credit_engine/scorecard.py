@@ -41,10 +41,12 @@ NOT_EXPLAINABLE = re.compile(
     r"|^HOUR_APPR|^WEEKDAY_APPR"
 )
 SENSITIVE = ("NAME_FAMILY_STATUS",)
+# Amendment A1: age is not a direct model input for any model.
+DECIDED_OUT = ("AGE_YEARS",)
 
 
 def product_exclusions(columns) -> tuple:
-    return tuple(c for c in columns if NOT_EXPLAINABLE.search(c)) + SENSITIVE
+    return tuple(c for c in columns if NOT_EXPLAINABLE.search(c)) + SENSITIVE + DECIDED_OUT
 
 
 def champion_scorecard(columns) -> "Scorecard":

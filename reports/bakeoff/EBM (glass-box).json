@@ -1,0 +1,20 @@
+{
+  "model": "EBM (glass-box)",
+  "gini_valid": 0.5396245216935687,
+  "ks_valid": 0.4009493477371287,
+  "calibration_error": 0.0027059979025808034,
+  "monotonicity": 1.0,
+  "cv_gini_mean": 0.504257565108505,
+  "cv_gini_std": 0.0016055384299467352,
+  "latency_ms": 5.12302350000482,
+  "approval_at_5pct": 0.823678619433725,
+  "gini_thin": 0.47761673718207454,
+  "explainability": 0.9,
+  "fit_seconds": 32.70164918899536,
+  "params": {
+    "lr": 0.01184431975182039,
+    "inter": 10,
+    "leaves": 4
+  },
+  "n_trials": 8
+}

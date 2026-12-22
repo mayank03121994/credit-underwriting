@@ -1,0 +1,24 @@
+{
+  "model": "LightGBM (unconstrained)",
+  "gini_valid": 0.5339842333602913,
+  "ks_valid": 0.39361595330378546,
+  "calibration_error": 0.004499218125490326,
+  "monotonicity": 0.54,
+  "cv_gini_mean": 0.5070644734466582,
+  "cv_gini_std": 0.002005344720447281,
+  "latency_ms": 6.2959589999991294,
+  "approval_at_5pct": 0.8244374105710446,
+  "gini_thin": 0.46043429211409515,
+  "explainability": 0.4,
+  "fit_seconds": 6.569007873535156,
+  "params": {
+    "lr": 0.027575529238707534,
+    "leaves": 14,
+    "mcs": 83,
+    "sub": 0.7824279936868144,
+    "col": 0.8925879806965068,
+    "l2": 0.006290644294586149,
+    "n": 500
+  },
+  "n_trials": 8
+}

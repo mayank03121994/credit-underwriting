@@ -13,6 +13,9 @@ Every decision that shapes the model, with the reasoning behind it.
 | 7 | Region rating as input | Include; measure disparity in week 5 | Predictive (bad rate 4.8% / 7.9% / 11.1% by rating) but a geography proxy | Final call at Gate 2/3 with numbers |
 | 8 | Which variables may be used | Only variables explainable in a rejection letter | Every reason must be writable for the customer | -0.4 Gini points; about 220 fewer approvals per 100,000 at a 5% bad rate |
 | 9 | Marital status | Excluded; tested as a fairness segment | Sensitive characteristic, hard to defend in a rejection | -0.02 Gini points; about 140 fewer approvals per 100,000 at a 5% bad rate |
+| 10 | Bake-off weights | Gini 30%, explainability 20%, calibration 15%, monotonicity 15%, stability 10%, latency 10% | Business growth first, an explained decision for every rejection second | Winner unchanged under growth-heavy and regulator-heavy weights |
+| 11 | Monotonic constraints | Enforced on 9 variables with a clear business direction; loan term and car age left free | Reasons must point the way a credit officer expects | No accuracy cost: constrained XGBoost beat unconstrained (0.530 vs 0.525) |
+| 12 | Shortlist | 2 models after testing every family with an equal tuning budget | Fair comparison before choosing | Shortlist proposed for Gate 2: EBM and LightGBM (monotonic) |
 
 ## Week-2 champion scorecard (validation set)
 
@@ -24,3 +27,14 @@ Every decision that shapes the model, with the reasoning behind it.
 | PSI train vs validation | 0.0003 |
 | Gini, thin-file / with bureau file | 0.403 / 0.509 |
 | Approval rate at 5% bad rate among approved | 79.4% |
+
+## Week-3 bake-off (validation set, 11 models)
+
+| Model | Gini | Approval at 5% bad rate | Weighted score |
+|---|---|---|---|
+| EBM (glass-box) | 0.540 | 82.4% | 0.926 |
+| WoE scorecard | 0.494 | 79.4% | 0.833 |
+| LightGBM (monotonic) | 0.532 | 82.4% | 0.801 |
+| XGBoost (monotonic) | 0.530 | 82.0% | 0.796 |
+
+Full table: `reports/bakeoff_results.csv`. Validation was used to compare 11 models, so these numbers are slightly optimistic; the locked holdout decides at Gate 2.
