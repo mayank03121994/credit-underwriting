@@ -1,0 +1,36 @@
+{
+  "model": "WoE scorecard",
+  "gini_valid": 0.493520751787492,
+  "ks_valid": 0.3669127791278718,
+  "calibration_error": 0.00269609184471697,
+  "monotonicity": 1.0,
+  "cv_gini_mean": 0.4859645491304844,
+  "cv_gini_std": 0.0014789499041105584,
+  "latency_ms": 2.686695000008399,
+  "approval_at_5pct": 0.7935220916619694,
+  "gini_thin": 0.40278624380300565,
+  "explainability": 1.0,
+  "fit_seconds": 11.435380458831787,
+  "params": {
+    "features": [
+      "EXT_SOURCE_3",
+      "EXT_SOURCE_2",
+      "EXT_SOURCE_1",
+      "YEARS_EMPLOYED",
+      "OCCUPATION_TYPE",
+      "BUR_VINTAGE_YEARS",
+      "CREDIT_TO_GOODS",
+      "ORGANIZATION_TYPE",
+      "BUR_N_ACTIVE",
+      "BUR_ACTIVE_DEBT_RATIO",
+      "REGION_RATING_CLIENT_W_CITY",
+      "NAME_EDUCATION_TYPE",
+      "CREDIT_TERM_MONTHS",
+      "BUR_CARD_UTILISATION",
+      "BUR_MAX_OVERDUE_AMT",
+      "REG_CITY_NOT_LIVE_CITY",
+      "OWN_CAR_AGE"
+    ]
+  },
+  "n_trials": 8
+}

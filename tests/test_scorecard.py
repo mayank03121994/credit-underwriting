@@ -66,5 +66,5 @@ def test_product_exclusions_cover_decisions():
     cols = ["FLOORSMAX_AVG", "FLAG_DOCUMENT_3", "DAYS_LAST_PHONE_CHANGE", "NAME_FAMILY_STATUS",
             "EXT_SOURCE_2", "AGE_YEARS", "BUR_CARD_UTILISATION"]
     ex = set(product_exclusions(cols))
-    assert {"FLOORSMAX_AVG", "FLAG_DOCUMENT_3", "DAYS_LAST_PHONE_CHANGE", "NAME_FAMILY_STATUS"} <= ex
-    assert not ex & {"EXT_SOURCE_2", "AGE_YEARS", "BUR_CARD_UTILISATION"}
+    assert {"FLOORSMAX_AVG", "FLAG_DOCUMENT_3", "DAYS_LAST_PHONE_CHANGE", "NAME_FAMILY_STATUS", "AGE_YEARS"} <= ex
+    assert not ex & {"EXT_SOURCE_2", "BUR_CARD_UTILISATION"}

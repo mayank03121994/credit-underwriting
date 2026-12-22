@@ -1,0 +1,20 @@
+{
+  "model": "Random forest",
+  "gini_valid": 0.503326885407742,
+  "ks_valid": 0.37194662706413284,
+  "calibration_error": 0.008313486953482694,
+  "monotonicity": 0.20925925925925926,
+  "cv_gini_mean": 0.487606225376999,
+  "cv_gini_std": 0.001584987165929164,
+  "latency_ms": 28.219971999988047,
+  "approval_at_5pct": 0.8111260460477822,
+  "gini_thin": 0.42529915256222295,
+  "explainability": 0.3,
+  "fit_seconds": 44.85340619087219,
+  "params": {
+    "depth": 13,
+    "leaf": 37,
+    "mf": 0.21363873852248522
+  },
+  "n_trials": 8
+}

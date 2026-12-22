@@ -1,0 +1,19 @@
+{
+  "model": "Decision tree",
+  "gini_valid": 0.442556731941844,
+  "ks_valid": 0.33582231012652614,
+  "calibration_error": 0.002582092178342184,
+  "monotonicity": 0.9088888888888889,
+  "cv_gini_mean": 0.4126034969506005,
+  "cv_gini_std": 0.0035344051792654176,
+  "latency_ms": 4.959762499993303,
+  "approval_at_5pct": 0.7506178727832459,
+  "gini_thin": 0.3649190066941974,
+  "explainability": 0.7,
+  "fit_seconds": 2.8830974102020264,
+  "params": {
+    "depth": 7,
+    "leaf": 765
+  },
+  "n_trials": 8
+}

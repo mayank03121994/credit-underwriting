@@ -16,8 +16,10 @@ Data: [Home Credit Default Risk](https://www.kaggle.com/c/home-credit-default-ri
 data/raw/            Kaggle CSVs (not committed)
 data/processed/      modelling table (parquet)
 src/credit_engine/   data.py (cleaning, bureau features), metrics.py (Gini, KS, IV, PSI),
-                     scorecard.py (binning, WoE, selection, logistic regression, PDO points)
-notebooks/           01_data_understanding.ipynb, 02_scorecard.ipynb
+                     scorecard.py (binning, WoE, selection, logistic regression, PDO points),
+                     bakeoff.py (11-model comparison on six weighted criteria)
+notebooks/           01_data_understanding.ipynb, 02_scorecard.ipynb, 03_bakeoff.ipynb
+scripts/             run_bakeoff.py (tunes and scores every model family, about 25 min on 2 CPUs)
 docs/                decision_log.md
 tests/               pytest: metrics + data contracts
 api/  app/  monitoring/  configs/  docs/  reports/
@@ -36,7 +38,8 @@ jupyter notebook notebooks/01_data_understanding.ipynb
 |---|---|---|
 | 1 | Data profile, bureau features, IV preview, tests | ✅ |
 | 2 | WoE scorecard (17 variables, validation Gini 0.494) + PRD v1 | ✅ |
-| 3–4 | Model bake-off, SHAP reason codes, cut-off | |
+| 3 | Model bake-off: EBM leads (validation Gini 0.540, +3,020 approvals per 100,000 at a 5% bad rate vs the scorecard) | ✅ |
+| 4 | Champion decision, reason codes, cut-off strategy | |
 | 5–6 | Fairness, reject inference, MLflow, API, monitoring | |
 | 7–8 | Demo app, GenAI layer, case study | |
 
